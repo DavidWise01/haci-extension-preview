@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 1266
 slug  : haci-extension-preview
-seal  : 00952f159487a515c43010d9fc7b0fe0c7e0ebeebb803a704847f9a7a82d07a7
-prev  : d9161dc661eea92c3f69005f8e5718184befa96926d2a14162117184310b86fb
-link  : 68725668ebe11d6ae23f94e6d5d5b0a97aaa24e8ed18222df994e5b942b7622b
-head  : eff4338d5feb1c1a3d8b51b42f6042e41cc2c47f908ed6e326673243b18a5461
+seal  : 90315b99fc90b5c42131e5145ed2005cb67532b310754f2914102bab8212da9e
+prev  : e817c0709c27bfdd1bdfb7d7aa4c848384c880d1c90fb9d15829dc702982956a
+link  : 121e8bfcfde677474818ea67426a4e8ed659a54adac1c50f87c28eb3b76ff794
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
